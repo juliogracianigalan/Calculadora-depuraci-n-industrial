@@ -5,14 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora Depuración Industrial | INESPRO S.L.</title>
     <style>
-        /* Variables de color solicitadas */
+        /* =========================================================
+           COLORES CORPORATIVOS EXTRAÍDOS DEL LOGO INESPRO
+           ========================================================= */
         :root {
-            --azul-principal: #1565C0;
-            --verde-cta: #2E7D32;
-            --amarillo-alerta: #FFEB3B;
+            --azul-principal: #32448D; /* Azul Oscuro del Logo */
+            --verde-cta: #38A880;      /* Verde del Logo */
+            --amarillo-alerta: #FFEB3B; /* Lo mantenemos para resaltar palabras clave */
             --blanco: #ffffff;
             --gris-fondo: #f4f7f6;
-            --texto-oscuro: #333333;
+            --texto-oscuro: #545454;   /* Gris oscuro del texto del logo */
         }
 
         /* Resets y tipografía */
@@ -29,7 +31,7 @@
             line-height: 1.6;
         }
 
-        /* Contenedor principal estilo Gamma (centrado, ancho máximo) */
+        /* Contenedor principal estilo Gamma */
         .container {
             max-width: 800px;
             margin: 0 auto;
@@ -43,14 +45,12 @@
             padding: 20px;
             text-align: center;
             border-bottom: 2px solid var(--azul-principal);
+            background-color: var(--blanco);
         }
         
-        .branding {
-            font-size: 1.5rem;
-            font-weight: 800;
-            color: var(--azul-principal);
-            text-transform: uppercase;
-            letter-spacing: 2px;
+        .logo-img {
+            max-height: 60px; /* Ajusta este valor si lo quieres más grande o pequeño */
+            width: auto;
         }
 
         /* Sección Hero */
@@ -122,7 +122,7 @@
         input:focus, select:focus {
             outline: none;
             border-color: var(--azul-principal);
-            box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.2);
+            box-shadow: 0 0 0 2px rgba(50, 68, 141, 0.2);
         }
 
         /* Botón CTA */
@@ -138,7 +138,7 @@
             width: 100%;
             margin-top: 20px;
             text-transform: uppercase;
-            box-shadow: 0 4px 6px rgba(46, 125, 50, 0.3);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
             transition: all 0.3s ease;
         }
 
@@ -169,7 +169,7 @@
 
 <div class="container">
     <header class="header">
-        <div class="branding">INESPRO S.L.</div>
+        <img src="logo.png" alt="INESPRO S.L." class="logo-img">
     </header>
 
     <section class="hero">
@@ -208,10 +208,16 @@
                         <option value="Otro">Otro</option>
                     </select>
                 </div>
+                
                 <div class="form-group">
-                    <label for="caudal">Caudal a tratar (m³/día) *</label>
-                    <input type="number" id="caudal" name="caudal" required placeholder="Ej: 250">
+                    <label for="proyecto">¿Va a iniciar un proyecto de depuración? *</label>
+                    <select id="proyecto" name="proyecto" required>
+                        <option value="" disabled selected>Selecciona una opción...</option>
+                        <option value="Si">Sí</option>
+                        <option value="No">No</option>
+                    </select>
                 </div>
+
                 <div class="form-group full-width">
                     <button type="submit" class="cta-btn">OBTENER CALCULADORA AHORA</button>
                 </div>
