@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculadora Depuración Industrial | Julio Graciani</title>
+    <title>Calculadora Depuración Industrial | INESPRO S.L.</title>
     <style>
         /* Variables de color solicitadas */
         :root {
@@ -46,11 +46,11 @@
         }
         
         .branding {
-            font-size: 1.2rem;
-            font-weight: 700;
+            font-size: 1.5rem;
+            font-weight: 800;
             color: var(--azul-principal);
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 2px;
         }
 
         /* Sección Hero */
@@ -73,39 +73,8 @@
 
         .hook {
             font-size: 1.2rem;
-            margin-bottom: 30px;
+            margin-bottom: 0;
             font-weight: 300;
-        }
-
-        /* Captura de pantalla (Placeholder) */
-        .screenshot-wrapper {
-            padding: 0 30px;
-            margin-top: -30px;
-        }
-
-        .screenshot-mockup {
-            background-color: #e0e0e0;
-            border: 4px solid var(--blanco);
-            border-radius: 8px;
-            height: 250px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-            color: #666;
-            font-weight: bold;
-            text-align: center;
-            padding: 20px;
-            background-image: repeating-linear-gradient(45deg, #e0e0e0 25%, transparent 25%, transparent 75%, #e0e0e0 75%, #e0e0e0), repeating-linear-gradient(45deg, #e0e0e0 25%, var(--blanco) 25%, var(--blanco) 75%, #e0e0e0 75%, #e0e0e0);
-            background-position: 0 0, 10px 10px;
-            background-size: 20px 20px;
-        }
-
-        .screenshot-mockup p {
-            background: rgba(255,255,255,0.9);
-            padding: 15px;
-            border-radius: 4px;
-            border: 2px dashed var(--azul-principal);
         }
 
         /* Sección Formulario */
@@ -118,6 +87,7 @@
             font-size: 1.5rem;
             margin-bottom: 30px;
             color: var(--azul-principal);
+            font-weight: 700;
         }
 
         .form-grid {
@@ -192,7 +162,6 @@
         @media (max-width: 600px) {
             .hero h1 { font-size: 2rem; }
             .form-grid { grid-template-columns: 1fr; }
-            .screenshot-mockup { height: 200px; }
         }
     </style>
 </head>
@@ -200,19 +169,13 @@
 
 <div class="container">
     <header class="header">
-        <div class="branding">Julio Graciani - Tratamiento Aguas Industriales</div>
+        <div class="branding">INESPRO S.L.</div>
     </header>
 
     <section class="hero">
         <h1>¿Los cánones de vertido ahogan tu rentabilidad? <span>Calcula tu solución óptima hoy.</span></h1>
         <p class="hook">Descubre qué tecnología (MBBR, MBR, Físico-Químico...) necesitas, su CAPEX/OPEX exacto y el ROI de tu inversión industrial. Deja de adivinar y empieza a rentabilizar tu EDARI.</p>
     </section>
-
-    <div class="screenshot-wrapper">
-        <div class="screenshot-mockup">
-            <p>📸 [INSERTAR IMAGEN AQUÍ]<br>Ejemplo: Calculadora Excel - Proyecto MBBR 443.000€</p>
-        </div>
-    </div>
 
     <section class="form-section">
         <h2 class="form-title">Obtén la Calculadora Profesional Inmediatamente</h2>
@@ -250,14 +213,14 @@
                     <input type="number" id="caudal" name="caudal" required placeholder="Ej: 250">
                 </div>
                 <div class="form-group full-width">
-                    <button type="submit" class="cta-btn">DESCARGAR GRATIS + BONUS 30min</button>
+                    <button type="submit" class="cta-btn">OBTENER CALCULADORA AHORA</button>
                 </div>
             </div>
         </form>
     </section>
 
     <footer class="footer">
-        &copy; 2026 Julio Graciani. Especialista en Desarrollo de Negocio B2B - Ingeniería Ambiental (Andalucía). 
+        &copy; 2026 INESPRO S.L. Especialistas en Ingeniería Ambiental y Tratamiento de Aguas. 
         <br>Tus datos están seguros y no enviamos spam.
     </footer>
 </div>
